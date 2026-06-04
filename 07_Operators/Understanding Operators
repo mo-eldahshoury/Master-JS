@@ -1,0 +1,10 @@
+Understanding Operators
+2 mins read
+Operators in JavaScript are symbols that perform operations on operands. They're fundamental to programming as they allow us to perform calculations, compare values, and control the flow of our programs.
+
+We'll cover four main categories of operators:
+
+Arithmetic Operators
+Comparison Operators
+Logical Operators
+Assignment Operators

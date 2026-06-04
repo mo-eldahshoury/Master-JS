@@ -1,0 +1,9 @@
+Understanding Loops
+
+Loops are used in programming to repeat a specific block of code multiple times. They're essential for automating repetitive tasks and processing data efficiently. In JavaScript, we have several types of loops, each with its own use case. We'll cover the following:
+
+for loop
+while loop
+do...while loop
+for...of loop (ES6+)
+
