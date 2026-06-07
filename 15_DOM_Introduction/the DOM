@@ -1,0 +1,10 @@
+Understanding the DOM
+
+The Document Object Model (DOM) is a programming interface for HTML documents. Think of it as a tree-like structure where each HTML element becomes a node in the tree. When a web page loads, the browser creates this DOM tree, which JavaScript can then interact with.
+
+Let's explore this by opening your browser's Developer Tools:
+
+Right-click anywhere on webpage
+Select "Inspect".
+You should see the Elements panel showing your HTML structure
+Try expanding and collapsing different elements in the Elements panel. Notice how elements nest inside each other, forming a tree structure. This is exactly how JavaScript sees your webpage.

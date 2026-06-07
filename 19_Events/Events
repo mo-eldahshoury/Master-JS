@@ -1,0 +1,10 @@
+What Are Events?
+
+Events in JavaScript represent things that happen in a web page. Think of them as your webpage's way of telling you "Hey, something just happened!" These "somethings" could be:
+
+A user clicking a button
+The webpage finishing loading
+A form being submitted
+A key being pressed
+The mouse moving over an element
+Just like a doorbell lets you know when someone's at the door, events let you know when something interesting happens on your webpage. And just like you can decide how to respond when your doorbell rings, you can write code to respond when an event occurs.
