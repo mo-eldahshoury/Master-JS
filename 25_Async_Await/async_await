@@ -1,0 +1,9 @@
+What is Async/Await?
+
+Async/await is a modern way to work with Promises, introduced in ES2017. It's what we call "syntactic sugar" - it provides a cleaner syntax to write Promise chains, but under the hood, it's still working with Promises. Instead of chaining multiple .then() calls, async/await allows us to write asynchronous code that looks and feels like synchronous code.
+
+Important points to remember:
+
+The async keyword can only be used when declaring a function
+Any function declared with async will automatically return a Promise
+This is just a different way to write .then() chains - it's not a replacement for Promises themselves
