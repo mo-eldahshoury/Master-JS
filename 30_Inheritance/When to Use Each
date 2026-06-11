@@ -1,0 +1,13 @@
+When to Use Each (Composition vs Inheritance)
+Use Inheritance When:
+
+There's a clear "is-a" relationship (a Dog is an Animal)
+The child class is a specialized version of the parent
+You want to share code between related classes
+The parent's behavior makes sense for all children
+Use Composition When:
+
+There's a "has-a" relationship (a Car has an Engine)
+You need more flexibility in combining behaviors
+Classes need to share some but not all behavior
+The inheritance hierarchy would get too complex

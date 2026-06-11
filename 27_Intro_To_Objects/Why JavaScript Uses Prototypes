@@ -1,0 +1,31 @@
+// Why JavaScript Uses Prototypes
+
+// JavaScript uses prototypes for three main reasons:
+
+// Memory efficiency - methods are shared among all instances
+// Dynamic updates - changing the prototype affects all objects
+// Flexibility - prototypes can be modified at runtime
+// Let's see this in action:
+
+// Adding a new method to Person.prototype
+Person.prototype.introduce = function() {
+    console.log(`I am ${this.age} years old`);
+};
+
+// Both existing objects get the new method!
+john.introduce(); // "I am 30 years old"
+jane.introduce(); // "I am 25 years old"
+
+// Compare memory usage
+console.log(john.greet === jane.greet); // true - same function!
+
+
+// Summary
+// Every JavaScript object has a prototype
+// Prototypes form a chain that enables inheritance
+// Constructor functions create objects with shared prototypes
+// The 'new' keyword creates objects and sets up their prototype chain
+// Prototype-based inheritance is memory efficient and flexible
+// Next, we'll explore more advanced patterns with constructors and prototypes, building on these fundamental concepts.
+
+
